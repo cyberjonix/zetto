@@ -115,11 +115,6 @@ nav{position:sticky;top:0;z-index:100;background:var(--white);border-bottom:1px 
 .nav-links{display:flex;align-items:center;gap:4px}
 .nav-link{font-size:14px;font-weight:500;color:var(--gray-700);padding:8px 14px;border-radius:var(--radius);transition:color .15s,background .15s;white-space:nowrap}
 .nav-link:hover,.nav-link.active{color:var(--navy);background:var(--gray-100)}
-.nav-dropdown{position:relative}
-.nav-dropdown-menu{position:absolute;top:calc(100% + 8px);left:0;background:var(--white);border:1px solid var(--gray-300);border-radius:8px;min-width:220px;box-shadow:var(--shadow);padding:8px;opacity:0;pointer-events:none;transform:translateY(-8px);transition:all .2s}
-.nav-dropdown:hover .nav-dropdown-menu{opacity:1;pointer-events:auto;transform:translateY(0)}
-.nav-dropdown-item{display:block;padding:10px 14px;font-size:14px;color:var(--gray-700);border-radius:4px;transition:background .15s}
-.nav-dropdown-item:hover{background:var(--gray-100);color:var(--navy)}
 .nav-cta{display:flex;align-items:center;gap:10px}
 .nav-phone{font-family:var(--f-mono);font-size:14px;font-weight:500;color:var(--navy)}
 .hamburger{display:none;flex-direction:column;gap:5px;padding:8px;background:none;border:none;cursor:pointer}
@@ -414,17 +409,7 @@ footer{background:var(--navy);color:var(--white);padding:80px 0 0}
         </div>
       </a>
       <div class="nav-links">
-        <div class="nav-dropdown">
-          <a href="#services" class="nav-link">Services ▾</a>
-          <div class="nav-dropdown-menu">
-            <a class="nav-dropdown-item" href="#services">Dry Van</a>
-            <a class="nav-dropdown-item" href="#services">Reefer</a>
-            <a class="nav-dropdown-item" href="#services">Flatbed</a>
-            <a class="nav-dropdown-item" href="#services">LTL</a>
-            <a class="nav-dropdown-item" href="#services">Dedicated</a>
-          </div>
-        </div>
-
+        <a href="#services" class="nav-link">Services</a>
         <a href="#shippers" class="nav-link">For Shippers</a>
         <a href="#trust" class="nav-link">Safety</a>
         <a href="#lanes" class="nav-link">Lanes</a>
@@ -923,7 +908,7 @@ footer{background:var(--navy);color:var(--white);padding:80px 0 0}
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 Zetto Logistics LLC · Philadelphia, PA · All rights reserved</span>
+      <span>© 2027 Zetto Logistics LLC · Philadelphia, PA · All rights reserved</span>
       <div class="footer-bottom-links">
         <a href="/privacy.html">Privacy Policy</a>
         <a href="/terms.html">Terms of Service</a>
